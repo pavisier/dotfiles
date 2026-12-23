@@ -5,6 +5,7 @@
   },
   "defaultProvider": "openai-codex",
   "defaultModel": "openai-codex/gpt-6-luna",
+  "defaultThinkingLevel": "medium",
   "enableInstallTelemetry": false,
   "enableAnalytics": false,
   "extensions":[
