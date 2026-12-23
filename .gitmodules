@@ -1,0 +1,9 @@
+[submodule "vim"]
+	path = vim
+	url = https://github.com/pavisier/vimrc.git
+[submodule "pi-packages"]
+	path = pi-packages
+	url = https://github.com/pavisier/pi-packages.git
+[submodule "ticket"]
+	path = ticket
+	url = https://github.com/pavisier/ticket.git

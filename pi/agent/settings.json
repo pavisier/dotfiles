@@ -1,0 +1,16 @@
+{
+  "theme": "system",
+  "modelThinkingLevels":{
+    "openai-codex/gpt-6-luna": "high"
+  },
+  "defaultProvider": "openai-codex",
+  "defaultModel": "openai-codex/gpt-6-luna",
+  "enableInstallTelemetry": false,
+  "enableAnalytics": false,
+  "extensions":[
+    "-builtin:mcp",
+    "-builtin:llama.cpp",
+    "-builtin:codemode",
+    "-builtin:tool-search"
+  ]
+}
