@@ -5,19 +5,66 @@
       "*": "allow",
       "*.env": "deny",
       "*.env.*": "deny",
+      "*auth.json": "deny",
+      "*credentials.json": "deny",
+      "*service-account*.json": "deny",
+      "*.pem": "deny",
+      "*.key": "deny",
+      "*.p12": "deny",
+      "*.pfx": "deny",
       "*.env.example": "allow",
-      "auth.json": "deny"
+      "*.env.sample": "allow",
+      "*.env.template": "allow"
     },
     "bash": {
       "*": "allow",
       "rm -rf *": "deny",
-      "sudo *": "ask"
+      "sudo *": "ask",
+
+      "git push *": "deny",
+      "git * push *": "deny",
+      "npm publish *": "deny",
+      "pnpm publish *": "deny",
+      "yarn publish *": "deny",
+      "bun publish *": "deny",
+
+      "curl *": "ask",
+      "wget *": "ask",
+
+      "npm install *": "ask",
+      "npm i *": "ask",
+      "npm ci *": "ask",
+      "pnpm install *": "ask",
+      "pnpm i *": "ask",
+      "pnpm add *": "ask",
+      "yarn install *": "ask",
+      "yarn add *": "ask",
+      "bun install *": "ask",
+      "bun add *": "ask",
+
+      "npx *": "ask",
+      "pnpm dlx *": "ask",
+      "yarn dlx *": "ask",
+      "bunx *": "ask",
+
+      "pip install *": "ask",
+      "pip3 install *": "ask",
+      "uv add *": "ask",
+      "uv pip install *": "ask",
+      "uvx *": "ask",
+
+      "brew install *": "ask",
+      "mise install *": "ask",
+      "mise use *": "ask"
     },
     "external_directory": {
       "*": "deny",
       "/tmp/*": "allow",
       "~/.pi/*": "allow",
+      "~/.agents/skills/*": "allow",
       "~/.local/share/mise/*": "allow"
     }
   }
 }
+
+
